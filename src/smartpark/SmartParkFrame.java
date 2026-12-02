@@ -17,7 +17,7 @@ public class SmartParkFrame extends javax.swing.JFrame {
     private void logIn() {
         String personnel = personnelField.getText().strip();
         if (personnel.isEmpty()) {
-            messageLabel.setText("Enter the personnel on duty.");
+            messageLabel.setText("Enter the Personnel on Duty.");
             personnelField.requestFocusInWindow();
             return;
         }
@@ -28,7 +28,7 @@ public class SmartParkFrame extends javax.swing.JFrame {
                 SmartParkSession session = new SmartParkSession(personnel);
                 session.open(this, new ParkingDeskForm(session));
             } else {
-                messageLabel.setText("Username or password is incorrect.");
+                messageLabel.setText("Username or Password is Incorrect.");
                 passwordField.selectAll();
                 passwordField.requestFocusInWindow();
             }

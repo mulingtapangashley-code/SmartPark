@@ -1,0 +1,6 @@
+# Java compiled files
+*.class
+
+# NetBeans build folders
+/build/
+/dist/
